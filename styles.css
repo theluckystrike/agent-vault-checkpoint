@@ -1,0 +1,93 @@
+.avc-modal {
+	max-width: 860px;
+}
+
+.avc-toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+	margin-bottom: 12px;
+}
+
+.avc-summary {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	padding: 8px 10px;
+	margin-bottom: 10px;
+	border-radius: var(--radius-s);
+	background: var(--background-secondary);
+	font-size: var(--font-ui-small);
+}
+
+.avc-risk-low {
+	color: var(--text-success);
+	font-weight: var(--font-semibold);
+}
+
+.avc-risk-medium {
+	color: var(--text-warning);
+	font-weight: var(--font-semibold);
+}
+
+.avc-risk-high {
+	color: var(--text-error);
+	font-weight: var(--font-semibold);
+}
+
+.avc-file-list {
+	max-height: 240px;
+	overflow: auto;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-s);
+	margin-bottom: 10px;
+}
+
+.avc-file-row {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 6px 10px;
+	border-bottom: 1px solid var(--background-modifier-border);
+	font-size: var(--font-ui-small);
+}
+
+.avc-file-path {
+	flex: 1;
+	font-family: var(--font-monospace);
+}
+
+.avc-badge-added {
+	color: var(--text-success);
+}
+
+.avc-badge-modified {
+	color: var(--text-warning);
+}
+
+.avc-badge-deleted {
+	color: var(--text-error);
+}
+
+.avc-badge-guard {
+	color: var(--text-error);
+	font-weight: var(--font-semibold);
+}
+
+.avc-diff-box {
+	max-height: 220px;
+	overflow: auto;
+	padding: 8px 10px;
+	border-radius: var(--radius-s);
+	background: var(--background-secondary);
+	font-family: var(--font-monospace);
+	font-size: var(--font-ui-smaller);
+	white-space: pre-wrap;
+}
+
+.avc-empty {
+	padding: 16px;
+	text-align: center;
+	color: var(--text-muted);
+}
