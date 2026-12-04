@@ -12,8 +12,8 @@ export const UPGRADE_COMMAND_NAME = `Upgrade to ${PRO_LABEL}`;
 export const SPONSORS: SponsorsConfig = {
 	clientId: 'Ov23lic5UPGPZqhBlBGg',
 	sponsorLogin: 'theluckystrike',
-	minMonthlyUsd: 5,
-	oneTimeUsd: 15,
+	minMonthlyUsd: 9,
+	oneTimeUsd: 29,
 	oneTimeMonths: 0,
 	scope: 'read:user',
 };
@@ -21,7 +21,7 @@ export const SPONSORS: SponsorsConfig = {
 export const PRO_UI = {
 	proSummary:
 		'Pro adds selective per-file rollback, protected-folder guardrails for locked notes, unlimited checkpoint retention beyond 5 snapshots, and full unified Markdown diff audit report exports.',
-	priceText: 'Sponsor $5 a month, or $15 once ($15 locks lifetime access before Dec 31, then $29).',
+	priceText: 'Sponsor $9 a month, or $29 once ($29 locks lifetime access before Dec 31, then $29).',
 };
 
 export const SELECTIVE_ROLLBACK_PRO_LEAD = `Selective per-file rollback requires ${PRO_LABEL}.`;
